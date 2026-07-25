@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - test_app (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - test_app (from `..`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  test_app:
+    :path: ".."
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  test_app: e2c5ed00388030102c76f6c1ffd4df55d2964483
+
+PODFILE CHECKSUM: d491dee4adebc7a850ef5cb055e1944c2a9fb6d8
+
+COCOAPODS: 1.16.2
